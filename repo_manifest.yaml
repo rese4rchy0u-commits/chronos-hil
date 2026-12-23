@@ -1,0 +1,15 @@
+schema_version: 1
+slug: chronos-hil
+title: 'Chronos-HIL: Physics-Guided Cross-Layer Fuzzing & Deterministic TSN Failover'
+objective_id: chronos-hil
+hardware_target: teensy41-pmu
+venue_targets: IEEE S&P / NDSS / IEEE RTSS / ACM TCPS
+default_compute_target: ubuntu-lab
+deliverables:
+- experiment
+- article
+- product
+locked_paths:
+- repo_manifest.yaml
+- specs/
+- tests/locked/

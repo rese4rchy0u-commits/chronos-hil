@@ -1,0 +1,19 @@
+schema_version: 1
+slug: chronos-hil
+hardware_target: teensy41-pmu
+hil_mode: required_teensy41_canfd_tsn
+required_checks:
+- ssh_host
+- arm_none_eabi_gcc
+- arm_none_eabi_size
+- teensy_flasher
+- udev_teensy_rules
+- dialout_group
+- teensy41_usb
+- can0_socketcan
+- tc_taprio
+- eth_carrier_ptp
+- firmware_source
+optional_checks: []
+notes: Requires Teensy 4.1 FlexCAN3 + CAN-FD bus (MCP2518FD/TCAN1042 + 120 Ohm termination
+  + host can0) AND wired Ethernet link with PTP/tc taprio for IEEE 802.1Qbv GCL failover.

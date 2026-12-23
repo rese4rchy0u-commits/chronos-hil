@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bootstrap-core",
+    "depends_on": [],
+    "kind": "feature",
+    "compute_target": "ubuntu-lab",
+    "ip_hold": false,
+    "prompt": "Implement the initial vertical slice for Chronos-HIL: Physics-Guided Cross-Layer Fuzzing & Deterministic TSN Failover under src/ with deterministic unit tests.",
+    "allowed_paths": [
+      "src/",
+      "tests/"
+    ],
+    "locked_paths": [
+      "repo_manifest.yaml",
+      "specs/",
+      "tests/locked/"
+    ],
+    "check_cmd": "python3 -m unittest discover -s tests",
+    "max_retries": 3
+  }
+]
