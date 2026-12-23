@@ -18,3 +18,4 @@ paper/build/
 *.log
 *.out
 .DS_Store
+.spannercg/
